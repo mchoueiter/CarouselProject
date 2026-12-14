@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAROUSEL</title>
+<meta name="description" content="CAROUSEL is an exhibition venue on an analog slide projector. Gabriela Salazar and Mary Choueiter, since 2013.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --yellow: #FFC800;
+    --red: #F24F35;
+    --ink: #000;
+    --link: #666;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--yellow); }
+  body {
+    margin: 0;
+    background: var(--yellow);
+    color: var(--ink);
+    font-family: "Archivo", Arial, sans-serif;
+    font-size: clamp(19px, 2.6vw, 24px);
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 760px;
+    padding: clamp(40px, 9vw, 96px) clamp(24px, 7vw, 72px) 0;
+  }
+  /* Sections are spaced exactly like paragraphs: one 1.1em gap */
+  section + section { margin-top: 0; }
+  p { margin: 0 0 1.1em; }
+
+  .c, h2 {
+    font-family: "Archivo Black", "Arial Black", sans-serif;
+    color: var(--red);
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    font-weight: 400;
+  }
+  h2 {
+    font-size: 1em;
+    margin: 0 0 0.55em;
+    padding: 0;
+  }
+
+  /* White-box links, as in the original */
+  a {
+    color: var(--link);
+    background: #fff;
+    text-decoration: none;
+    padding: 0.02em 0.25em;
+  }
+  a:hover, a:focus-visible { color: var(--ink); outline: none; }
+
+  .past { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .past li { margin: 0; line-height: 1.39; }
+
+  footer {
+    max-width: 760px;
+    margin-top: clamp(96px, 16vw, 180px);
+    padding: 0 clamp(24px, 7vw, 72px) 32px;
+    font-size: 11px;
+  }
+  footer::before {
+    content: "";
+    display: block;
+    width: 130px;
+    border-top: 1px dotted var(--ink);
+    margin-bottom: 8px;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <section id="about">
+    <p><span class="c">Carousel</span> is an exhibition venue on an analog slide projector. In a series of one-night-only exhibitions, each at a different site, artists or artist collaboratives are given complete creative control over the use of the projector. Unexpected and revelatory uses of the projector and slides encouraged.</p>
+    <p><span class="c">Carousel</span> is Gabriela Salazar and Mary Choueiter, since 2013.</p>
+  </section>
+
+  <section id="past">
+    <h2>Past Carousels</h2>
+    <ul class="past">
+      <li><a href="https://docs.google.com/presentation/d/10rNN-Ckg_bwH37061YWBK7mpF2rCHQbIAG9NA6M2Vzc/present" target="_blank" rel="noopener">Elizabeth Skadden</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1eQfz_5M8rkOl3hO7yoRvAMGbuPu2nUZiVRHrsXB_jF8/present" target="_blank" rel="noopener">Audra Wolowiec</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1DTldnDLKjYZJSuSs49D8izsrNAYmfupQjqZJBcWf2R4/present" target="_blank" rel="noopener">Gregory Kalliche</a></li>
+      <li><a href="https://docs.google.com/presentation/d/15VAhIGtcNHQTSyNpi2I0mvAF3d0S8QiLaJqWl0HApd0/present" target="_blank" rel="noopener">David Horvitz</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1k3sSSa61PpqXrbv_wGOnEwG_jyRGtx8AydrQltPfWd8/present" target="_blank" rel="noopener">Amanda Friedman and Joanna Yagerman</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1g90G5LlvOesLbIhFPmhwrRUPTROXXtHyI_6URxE3Sxc/present" target="_blank" rel="noopener">Sarah Butler</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1bqkonHZmxoYnibwIeFKB5y-z50NlfW1rUaBtXuvkkCc/present" target="_blank" rel="noopener">Heather M. O'Brien</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1wnaAk5eGHi514AO2B95y5MrP1ThxxJZCaowcyBW4Eak/present" target="_blank" rel="noopener">Bill Santen</a></li>
+      <li><a href="https://docs.google.com/presentation/d/14zlbx0MVN_9JVBmlEzkTK7w4JCWcGAFjRdbvbj6IIGs/present" target="_blank" rel="noopener">Sarah Rowe</a></li>
+      <li><a href="https://docs.google.com/presentation/d/12NVymjTea9NYED3C_Wd-AvQ4ye-32VCMX8wKFj2Hdak/present" target="_blank" rel="noopener">Amy Khoshbin and Erica Magrey</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1xMWLVLdaLqdFC8T8sPmHdDsLxxUhJcDSdXIMKb-mdP4/present" target="_blank" rel="noopener">Emmalea Russo</a></li>
+    </ul>
+  </section>
+
+  <section id="submit">
+    <h2>Submit a Carousel</h2>
+    <p>To propose a <span class="c">Carousel</span> follow <a href="https://docs.google.com/forms/d/e/1FAIpQLSfDAaXa21kNTzjlrdyZ5xn4sPVS2oRzKI7QaOlv7KAinqVFcA/viewform" target="_blank" rel="noopener">this link</a> and fill out our submission form.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Stay in Touch</h2>
+    <p>To say hi and for other inquiries click <a href="mailto:mchoueiter@gmail.com">here</a>.</p>
+  </section>
+
+</main>
+
+<footer>All material on this website is copyrighted by CAROUSEL and the artists who created the work. © CAROUSEL 2026</footer>
+</body>
+</html>
